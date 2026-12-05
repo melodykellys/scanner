@@ -1,3 +1,5 @@
+# You can use your version of python and install any dependencies you need in the `requirements.txt` file. This action will run a web security audit on the specified target URL, checking for HTTP security headers, server banner disclosures, and performing port reconnaissance.
+
 name: 'SOC Web Recon & Hardening Audit'
 description: 'Audits HTTP security headers, detects server banner disclosures, and runs port recon in your CI/CD pipeline.'
 author: 'melodykellys'
